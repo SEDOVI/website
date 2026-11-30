@@ -15,6 +15,13 @@ All tokens are on `:root` in `assets/site.css`: `--bg`, `--surface`, `--ink`, `-
 
 ## Patterns
 
+### Logo
+- Files are in `assets/logo/`. Never set the name in text; use the files.
+- Header: `a.logo > img` with `sedovi-wordmark.svg`, 16px tall, in a 44px link. Footer: `img.mark` with `sedovi-symbol.svg`, 32px tall.
+- On a dark background use the `-on-dark` files; their dot is a lighter blue.
+- Tab icon: `favicon.svg`, `favicon-32.png` and `apple-touch-icon.png`, linked in the head of every page.
+- Share images: `og.png` (Dutch) and `en/og.png` (English), 1200 x 630, with the wordmark, the symbol and the page headline.
+
 ### Grouped list (FAQ)
 - Apple source: Settings grouped rows, https://developer.apple.com/design/human-interface-guidelines/lists-and-tables
 - Markup: `.faq > details > summary + p`. Rows are at least 60px tall, separated by `--line`, on a `--surface` card.
