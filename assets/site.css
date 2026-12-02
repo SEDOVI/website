@@ -81,26 +81,26 @@ h3{margin:0;font-family:var(--display);font-weight:800;font-size:var(--step-2);l
 .projects.loop{scroll-snap-type:none;}
 .projects.loop > .project{transform:translateX(var(--drift,0px));will-change:transform;}
 .project{flex:0 0 min(86vw,560px);scroll-snap-align:start;background:var(--surface);border-radius:var(--radius-lg);box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden;}
-.project .body{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;flex:1;}
-.tag{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--muted);margin:0 0 14px;}
-.project h3{font-size:clamp(28px,2.6vw,38px);}
-.project p.desc{margin:16px 0 0;color:var(--muted);}
-.facts{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line);}
-.facts li{padding:12px 0;border-bottom:1px solid var(--line);font-size:var(--step-1);display:flex;gap:12px;}
+.project .body{padding:clamp(18px,2.4vw,30px);display:flex;flex-direction:column;flex:1;}
+.tag{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--muted);margin:0 0 8px;}
+.project h3{font-size:clamp(26px,2.2vw,32px);}
+.project p.desc{margin:10px 0 0;color:var(--muted);font-size:var(--step-1);line-height:1.45;}
+.facts{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line);}
+.facts li{padding:6px 0;line-height:1.35;border-bottom:1px solid var(--line);font-size:var(--step-1);display:flex;gap:12px;}
 .facts li::before{content:"→";color:var(--blue);font-family:var(--mono);}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:28px;}
-.links a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 16px;border:1px solid var(--line);border-radius:var(--pill);text-decoration:none;font-size:15px;font-weight:700;}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:16px;}
+.links a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:var(--pill);text-decoration:none;font-size:14px;font-weight:700;}
 .links a:hover{border-color:var(--ink);}
-.media{order:-1;position:relative;overflow:hidden;aspect-ratio:16/10;background:linear-gradient(160deg,#e6ecf7 0%,#eef0f4 60%);padding:clamp(20px,3vw,32px) 0 0 clamp(20px,3vw,32px);}
+.media{order:-1;position:relative;overflow:hidden;aspect-ratio:16/7;background:linear-gradient(160deg,#e6ecf7 0%,#eef0f4 60%);padding:clamp(16px,2.4vw,26px) 0 0 clamp(16px,2.4vw,26px);}
 .media.green{background:linear-gradient(160deg,#e3efe8 0%,#eef0ec 60%);}
 .media.warm{background:linear-gradient(160deg,color-mix(in srgb,var(--danger) 8%,var(--bg)) 0%,var(--bg) 60%);}
 .browser{width:100%;border-radius:12px 0 0 0;overflow:hidden;background:var(--surface);box-shadow:0 30px 60px -30px rgba(29,29,34,.35),0 0 0 1px rgba(29,29,34,.06);}
 .browser .bar{height:30px;display:flex;align-items:center;gap:6px;padding:0 12px;border-bottom:1px solid var(--line);background:#f7f7f9;}
 .browser .bar i{width:9px;height:9px;border-radius:50%;background:#d9d9df;}
 .browser .bar span{margin-left:12px;font-family:var(--mono);font-size:11px;color:var(--muted);}
-.phone{position:absolute;right:6%;top:24%;width:27%;border-radius:22px;overflow:hidden;border:5px solid #1d1d22;background:#1d1d22;box-shadow:0 30px 60px -20px rgba(29,29,34,.45);}
+.phone{position:absolute;right:6%;top:16%;width:22%;border-radius:22px;overflow:hidden;border:5px solid #1d1d22;background:#1d1d22;box-shadow:0 30px 60px -20px rgba(29,29,34,.45);}
 .phone img{border-radius:17px;}
-.project .note{font-family:var(--mono);font-size:12px;color:var(--muted);margin:16px 0 0;}
+.project .note{font-family:var(--mono);font-size:12px;color:var(--muted);margin:10px 0 0;}
 
 /* services */
 .services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px;}
@@ -167,6 +167,9 @@ footer nav a{font-family:var(--mono);font-size:12px;color:var(--muted);margin-le
   .services{grid-template-columns:1fr;}
   .steps{grid-template-columns:1fr;}
   footer nav a{margin:0 14px 0 0;}
+  .links{gap:6px;}
+  .links a{padding:8px 12px;font-size:13px;}
+  .facts li{font-size:14px;}
 }
 
 /* contact form sheet */
