@@ -15,7 +15,7 @@ use PHPMailer\PHPMailer\PHPMailer;
 
 const ALLOWED_ORIGINS = ['https://sedovi.nl', 'https://www.sedovi.nl'];
 const PROJECTS = [
-    'Weet ik nog niet', 'Prototype', 'Webapp of SaaS', 'App voor iPhone en Android', 'Onderhoud en doorbouwen',
+    'Weet ik nog niet', 'Prototype', 'Webapp of SaaS', 'App voor iPhone en Android', 'Code review', 'Onderhoud en doorbouwen',
     'Not sure yet', 'Web app or SaaS', 'iPhone and Android app', 'Maintenance and growth',
 ];
 const PER_IP_PER_HOUR = 5;
