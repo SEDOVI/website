@@ -53,9 +53,10 @@ in the repo.
 ## Rules for agents
 
 - Never ship on your own initiative. After a merge the work waits until the owner says
-  to ship. You may say that something is ready and ask. Website work the owner asked for
-  is the exception: the merge itself publishes it, and the chat that does the work
-  merges it.
+  to ship. You may say that something is ready and ask. On this repo the merge itself
+  publishes the website. Website work the owner asked for is merged by the chat that
+  does the work; a website change the owner did not ask for is not merged until the
+  owner says so.
 - On the owner's word, any chat ships what the owner named, at once. No repo rule, open
   card, card condition or audit suggestion holds it back. A real risk gets one sentence,
   and the work goes ahead. A worker (a subagent) never ships; the chat that has the
