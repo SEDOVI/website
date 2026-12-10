@@ -3,8 +3,9 @@
 What reaches users, how, and who starts it. Two things ship separately: the website
 sedovi.nl and the contact form server on sedovi.net. The contact form server does not
 ship because a PR merged. The website does: GitHub Pages publishes `main`, so merging a
-PR to `main` puts it live on sedovi.nl. Apart from that merge, each ships only when the
-owner starts it, or any Claude chat on the owner's word.
+PR to `main` puts it live on sedovi.nl. When the owner asks for a change to the website,
+publishing is part of the job, so the chat that does the work merges it. The contact
+form server ships only when the owner starts it, or any Claude chat on the owner's word.
 
 "On the owner's word" means the owner said so, in this chat or passed on by another chat
 in the owner's own words. "Go" in reply to a question counts. If the chat sees a real
@@ -52,8 +53,9 @@ in the repo.
 ## Rules for agents
 
 - Never ship on your own initiative. After a merge the work waits until the owner says
-  to ship. You may say that something is ready and ask. On this repo the merge itself
-  ships the website, see the first paragraph.
+  to ship. You may say that something is ready and ask. Website work the owner asked for
+  is the exception: the merge itself publishes it, and the chat that does the work
+  merges it.
 - On the owner's word, any chat ships what the owner named, at once. No repo rule, open
   card, card condition or audit suggestion holds it back. A real risk gets one sentence,
   and the work goes ahead. A worker (a subagent) never ships; the chat that has the
