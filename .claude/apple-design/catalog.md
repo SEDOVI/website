@@ -1,6 +1,6 @@
 # Apple design catalog
 
-How sedovi.nl builds each pattern. Static HTML, one shared stylesheet. Read this before changing the site.
+How sedovi.nl builds each pattern. Static HTML, one shared stylesheet.
 
 ## Reference screens
 
@@ -12,12 +12,12 @@ How sedovi.nl builds each pattern. Static HTML, one shared stylesheet. Read this
 
 ## Tokens
 
-All tokens are on `:root` in `assets/site.css`: `--bg`, `--surface`, `--ink`, `--muted`, `--line`, `--blue`, `--blue-ink`, the type steps `--step-1` to `--step-4`, `--gutter`, `--max`, `--section`, `--radius`, `--radius-lg`, `--pill`, `--shadow`. Fonts are Hanken Grotesk (text), Schibsted Grotesk (display) and Space Mono (labels). Never hardcode a color, size or radius in the HTML.
+All tokens are on `:root` in `assets/site.css`: `--bg`, `--surface`, `--ink`, `--muted`, `--line`, `--blue`, `--blue-ink`, the type steps `--step-1` to `--step-4`, `--gutter`, `--max`, `--section`, `--radius`, `--radius-lg`, `--pill`, `--shadow`. Fonts are Hanken Grotesk (text), Schibsted Grotesk (display) and Space Mono (labels).
 
 ## Patterns
 
 ### Logo
-- Files are in `assets/logo/`. Never set the name in text; use the files.
+- Files are in `assets/logo/`; the name is always the logo file, not text.
 - Header: `a.logo > img` with `sedovi-wordmark.svg`, 16px tall, in a 44px link. Footer: `img.mark` with `sedovi-symbol.svg`, 32px tall.
 - On a dark background use the `-on-dark` files; their dot is a lighter blue.
 - Tab icon: `favicon.svg`, `favicon-32.png` and `apple-touch-icon.png`, linked in the head of every page.
@@ -30,7 +30,7 @@ All tokens are on `:root` in `assets/site.css`: `--bg`, `--surface`, `--ink`, `-
 ### Project card
 - Custom. A white card with a 16:10 media area on top (browser frame, phone frame overlapping on the right) and text below. Demo-data notes go in the card body as `p.note`.
 - Cards sit in a horizontal row (`.projects`, closest to the apple.com "Get to know" shelves), so the page doesn't grow taller with each new project. Two cards fit side by side from 1000px. Under that each card is min(86vw, 560px) wide. The row bleeds to the viewport edge through `--inset` but snaps cards to the page gutter.
-- `.rail-head` holds the heading and the round prev/next buttons. `site.js` hides the buttons when everything fits and disables them at each end. To add a project, add one more `article.project`; no other change is needed (update the "Twee producten / Two products" lede).
+- `.rail-head` holds the heading and the round prev/next buttons. `site.js` hides the buttons when everything fits and disables them at each end. To add a project, add one more `article.project`; no other change is needed except the product count in the Work lede ("Vier producten" / "Four products").
 
 ### Service card with price
 - Custom, closest to apple.com "compare models" cards. Mono "from" label, display-font price, one-line description. No feature list until the owner approves package contents.

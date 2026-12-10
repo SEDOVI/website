@@ -1,15 +1,12 @@
 # Deploy
 
-What reaches users, how, and who starts it. Two things ship separately: the website
-sedovi.nl and the contact form server on sedovi.net. The contact form server does not
-ship because a PR merged. The website does: GitHub Pages publishes `main`, so merging a
-PR to `main` puts it live on sedovi.nl. When the owner asks for a change to the website,
-publishing is part of the job, so the chat that does the work merges it. The contact
-form server ships only when the owner starts it, or any Claude chat on the owner's word.
+Shipping follows the global `## Shipping` rule in `~/.claude/CLAUDE.md` and
+`~/.gemini/GEMINI.md`. This file holds
+only how this repo ships.
 
-"On the owner's word" means the owner said so, in this chat or passed on by another chat
-in the owner's own words. "Go" in reply to a question counts. If the chat sees a real
-risk, it says so in one sentence and goes ahead without waiting.
+Two parts ship separately: the website sedovi.nl and the contact form server on
+sedovi.net. GitHub Pages publishes `main`, so merging a PR to `main` puts the website
+live: a merge here is a ship.
 
 | What | How it goes live |
 |---|---|
@@ -18,15 +15,15 @@ risk, it says so in one sentence and goes ahead without waiting.
 
 ## Before anything ships: CI
 
-The repo has no CI workflows and no required checks. `main` has no branch protection.
+The repo has no CI workflows and no required checks. The `protect-main` ruleset makes
+`main` PR-only with squash merges.
 
 ## Website
 
 GitHub Pages serves sedovi.nl from the root of `main` with its own Jekyll build. The
 `CNAME` file holds the domain. There is no build step in the repo. Jekyll skips
 `_server/`, so the contact form code is not published on sedovi.nl. `_config.yml` keeps
-`docs/` off the site in the same way. Pages serves the
-legal pages without `.html`.
+`docs/` off the site in the same way. Pages serves the legal pages without `.html`.
 
 Checks after a merge: not recorded in the repo.
 
@@ -43,30 +40,14 @@ and the `ratelimit/` folder. Details are in [`_server/README.md`](../_server/REA
 How the files reach Strato, the checks after an upload and the rollback: not recorded
 in the repo.
 
-### Secrets and settings
+### Secrets
 
-- **No secret value ever goes in the repo, a PR or a chat.**
-- **Secrets:** `config.php` holds the mailbox password and exists only on the server.
-  Create it there from `_server/private/config.example.php`. Git ignores
-  `_server/private/config.php`.
+`config.php` holds the mailbox password and exists only on the server. Create it there
+from `_server/private/config.example.php`. Git ignores `_server/private/config.php`.
 
-## Rules for agents
+## Project rules
 
-- Never ship on your own initiative. After a merge the work waits until the owner says
-  to ship. You may say that something is ready and ask. On this repo the merge itself
-  publishes the website. Website work the owner asked for is merged by the chat that
-  does the work; a website change the owner did not ask for is not merged until the
-  owner says so.
-- On the owner's word, any chat ships what the owner named, at once. No repo rule, open
-  card, card condition or audit suggestion holds it back. A real risk gets one sentence,
-  and the work goes ahead. A worker (a subagent) never ships; the chat that has the
-  owner's word does.
-- Nothing ships unattended: no scheduled task or background run deploys, uploads or
-  submits anything.
-- Guard hooks stay as they are. When one blocks a step, give the owner the one command
-  to run.
-- Never use production data for testing. Test the contact form locally with `php -S` on
-  `_server/public/` and Mailpit on port 1025, as `_server/README.md` describes.
-- Changes to the contract between the website and the contact form (the fields
-  `contact.php` reads) are backward-compatible by default: the page in a visitor's
-  browser and the new script must work together.
+- Test the contact form locally, never against production: `php -S` on `_server/public/`
+  with Mailpit on port 1025, as `_server/README.md` describes.
+- Keep changes to the fields `contact.php` reads backward-compatible: a page already
+  open in a visitor's browser must still work with the new script.
