@@ -1,6 +1,7 @@
 # Deploy
 
-Shipping follows the global `## Shipping` rule in `~/.claude/CLAUDE.md`. This file holds
+Shipping follows the global `## Shipping` rule in `~/.claude/CLAUDE.md` and
+`~/.gemini/GEMINI.md`. This file holds
 only how this repo ships.
 
 Two parts ship separately: the website sedovi.nl and the contact form server on
@@ -14,7 +15,8 @@ live: a merge here is a ship.
 
 ## Before anything ships: CI
 
-The repo has no CI workflows and no required checks. `main` has no branch protection.
+The repo has no CI workflows and no required checks. The `protect-main` ruleset makes
+`main` PR-only with squash merges.
 
 ## Website
 
