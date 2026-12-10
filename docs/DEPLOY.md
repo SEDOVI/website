@@ -23,7 +23,8 @@ The repo has no CI workflows and no required checks. `main` has no branch protec
 
 GitHub Pages serves sedovi.nl from the root of `main` with its own Jekyll build. The
 `CNAME` file holds the domain. There is no build step in the repo. Jekyll skips
-`_server/`, so the contact form code is not published on sedovi.nl. Pages serves the
+`_server/`, so the contact form code is not published on sedovi.nl. `_config.yml` keeps
+`docs/` off the site in the same way. Pages serves the
 legal pages without `.html`.
 
 Checks after a merge: not recorded in the repo.
